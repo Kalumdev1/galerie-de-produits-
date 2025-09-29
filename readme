@@ -1,0 +1,68 @@
+# Galerie de Produits
+
+## Description
+
+Ce projet est une **galerie de présentation de produits** créée en HTML, CSS et JavaScript, conformément à la consigne :
+
+- 3 cartes produits avec **image**, **titre**, **description** et **prix**
+- **Images des cartes de même taille** pour une présentation uniforme
+- Effets **hover** pour interaction fluide
+- **Animations en fondu** (`fadeInUp`) à l’affichage des cartes
+- **Bascule clair / sombre** avec sauvegarde du thème choisi (`localStorage`)
+- Responsive : adapté aux **mobiles**, **tablettes** et **écrans larges**
+- Boutons “Ajouter” uniquement **visuels**, sans action réelle
+
+Le projet a été réalisé avec l’aide de **ChatGPT / Replit AI** pour générer le code initial et proposer des améliorations, tout en respectant la consigne et en gardant le contrôle sur le design, les animations et la structure.
+
+---
+
+## Installation / Utilisation
+
+1. Clonez le dépôt :
+```bash
+git clone <URL_DU_DEPOT>
+Ouvrez le projet dans Visual Studio Code
+
+Installez l’extension Live Server
+
+Cliquez droit sur index.html → Open with Live Server
+
+Testez les fonctionnalités :
+
+Hover sur les cartes
+
+Animations en fondu à l’ouverture
+
+Bascule clair/sombre avec icône
+
+Vérification de la réactivité sur différents écrans
+
+Structure du projet
+bash
+Copier le code
+GalerieProduits/
+│
+├─ images/
+│   ├─ produit1.jpg
+│   ├─ produit2.jpg
+│   └─ produit3.jpg
+├─ index.html       # Structure HTML de la galerie
+├─ style.css        # Styles CSS, animations, thème clair/sombre, responsive
+├─ script.js        # Bascule de thème et interactions JS
+└─ README.md        # Documentation complète du projet
+Technologies utilisées
+HTML5 : structure sémantique et accessible
+
+CSS3 : Flexbox, Grid, animations, transitions, responsive design
+
+JavaScript : bascule clair/sombre, fade-in, interactions simples
+
+Auteur
+Khadidiatou Ba — Étudiante en IDA, passionnée par le web, le design africain et oriental, et le développement front-end.
+
+Remarques
+Les boutons “Ajouter” sont uniquement visuels, aucun ajout au panier n’est implémenté
+
+Le projet est 100% HTML/CSS/JS, sans frameworks
+
+Les améliorations (hover, animations, thème, responsive, images mêmes tailles) ont été faites avec l’aide de l'IA pour fluidifier l’expérience utilisateur
